@@ -1,0 +1,13 @@
+{
+  "1507675511944642580": {
+    "modLogChannel": "1523829005562941602",
+    "logChannel": "1523829034880991322",
+    "welcome": {
+      "channelId": "1507688404371116093",
+      "enabled": true
+    },
+    "automod": {
+      "antilink": true
+    }
+  }
+}
